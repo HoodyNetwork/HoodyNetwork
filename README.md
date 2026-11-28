@@ -54,22 +54,22 @@ Desktops, terminals, Bots and files, each reachable at an HTTPS link.
 
 <br>
 
-> **Public soft launch** Â· Free plan, no card required. Free servers are given out through a waiting queue.
+> **Public soft launch** &middot; Free plan, no card required. Free servers are given out through a waiting queue.
 
 <br>
 
 <p align="center">
   <sub>
     <a href="https://hoody.com/?source=github-home">Website</a>
-    &nbsp;Â·&nbsp;
+    &nbsp;&middot;&nbsp;
     <a href="https://hoody.com/bots/?source=github-home">Bots</a>
-    &nbsp;Â·&nbsp;
+    &nbsp;&middot;&nbsp;
     <a href="https://docs.hoody.com">Docs</a>
-    &nbsp;Â·&nbsp;
+    &nbsp;&middot;&nbsp;
     <a href="https://hoody.com/pricing/?source=github-home">Pricing</a>
-    &nbsp;Â·&nbsp;
+    &nbsp;&middot;&nbsp;
     <a href="https://t.me/hoody">Telegram</a>
-    &nbsp;Â·&nbsp;
+    &nbsp;&middot;&nbsp;
     <a href="https://x.com/Hoody_AI">X</a>
   </sub>
 </p>
