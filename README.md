@@ -12,7 +12,7 @@
 
 <div align="center">
 
-### Hoody gives your AI Linux computers of its own
+### Computers + Bots + API
 
 Desktops, terminals, Bots and files, each reachable at an HTTPS link.
 
