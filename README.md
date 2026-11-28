@@ -12,7 +12,7 @@
 
 <div align="center">
 
-### Computers + Bots + API
+### The 100x Foundation: Computers + Bots + API
 
 Desktops, terminals, Bots and files, each reachable at an HTTPS link.
 
